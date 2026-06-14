@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --White: hsl(0, 0%, 100%);
+
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+
+  --Brown-800: hsl(14, 45%, 36%);
+
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  color: var(--Stone-600);
+  background-color: var(--Stone-100);
+}
+html {
+  font-size: 62.5%;
+}
+.main-container {
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  padding: 2.5rem;
+}
+.sub-container {
+  width: min(100%, 40rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background-color: var(--White);
+  padding: 25px;
+  border-radius: 1.5rem;
+}
+.prep-time {
+  margin-block-start: 2rem;
+  padding: 1.6rem;
+  background-color: var(--Rose-50);
+  line-height: 1.8rem;
+  border-radius: 1rem;
+}
+.prep-time-ul {
+  padding: 1.6rem;
+}
+.ingredients {
+  line-height: 1.9rem;
+}
+.ingd-ul {
+  padding: 1.7rem;
+}
+.instructions {
+  line-height: 1.8rem;
+}
+.inst-ul {
+  padding: 1.3rem;
+}
+.nutrition {
+  line-height: 1.8rem;
+}
+img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 1.5rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "YoungSerif", serif;
+  font-weight: 900;
+}
+h2 {
+  color: var(--Brown-800);
+}
+h3 {
+  color: var(--Rose-800);
+}
+h1 {
+  color: var(--Stone-900);
+  margin-block-end: 1rem;
+}
+.key {
+  color: var(--Stone-900);
+  font-weight: 600;
+}
+.weight {
+  color: var(--Brown-800);
+  font-weight: 600;
+}
+.benefit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 1rem;
+  padding-inline-end: 12rem;
+  padding-inline-start: 4rem;
+
+  text-align: left;
+}
+.table-info {
+  margin-block-start: 1rem;
+  margin-block-end: 1rem;
+}
+.nutrient-type,
+ul,
+p {
+  font-weight: 400;
+}
+hr {
+  background-color: var(--Stone-150);
+  border: none;
+  height: 1px;
+}
+ul.prep-time-ul li::marker {
+  color: var(--Rose-800);
+}
+ul.ingd-ul li::marker {
+  color: var(--Brown-800);
+}
+ol.inst-ul li::marker {
+  color: var(--Brown-800);
+  font-weight: 600;
+}
+ol.inst-ul li {
+  padding-left: 1rem;
+  margin-block-end: 0.8rem;
+}
